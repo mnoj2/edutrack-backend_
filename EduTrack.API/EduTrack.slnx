@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../EduTrack.Application/EduTrack.Application.csproj" Id="d737160b-ba57-4d30-a380-a6ea4f754560" />
+  <Project Path="../EduTrack.Domain/EduTrack.Domain.csproj" Id="ae859965-bf93-4f26-ae53-3b34d1164ebc" />
+  <Project Path="../EduTrack.Infrastructure/EduTrack.Infrastructure.csproj" Id="241e0082-c5d1-4a44-b87b-1fff76bb4c59" />
+  <Project Path="EduTrack.API.csproj" />
+</Solution>
